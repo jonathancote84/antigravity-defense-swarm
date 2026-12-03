@@ -1,0 +1,7 @@
+services:
+  swarm:
+    build: .
+    stdin_open: true
+    tty: true
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
